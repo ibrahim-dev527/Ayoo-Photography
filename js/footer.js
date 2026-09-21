@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <h5>Contact</h5>
           <a href="tel:+233244060681">024 406 0681</a>
           <a href="#" data-whatsapp-link="Hi Ayoo Complex Photo Studio, I'd like to enquire about a photoshoot.">Chat on WhatsApp</a>
-          <a href="https://www.google.com/maps?q=Alajo,+Accra,+Ghana" target="_blank" rel="noopener">Alajo, Accra, Ghana</a>
+          <a href="https://www.google.com/maps?cid=10397895437170409625" target="_blank" rel="noopener">Alajo Rd, Alajo, Accra</a>
         </div>
       </div>
       <div class="footer-bottom">

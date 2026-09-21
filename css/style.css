@@ -515,16 +515,26 @@ section:not(.bg-ink) .why-item:hover{border-color:var(--red); background:var(--w
   transition:border-color .3s var(--ease), transform .35s var(--ease), box-shadow .35s var(--ease);
 }
 .pkg-teaser:hover{border-color:var(--red); transform:translateY(-8px) scale(1.015); box-shadow:0 24px 40px -18px rgba(196,30,58,.28);}
-.pkg-teaser .price{
+.pkg-teaser-img{width:100%; aspect-ratio:4/3; border-radius:4px; overflow:hidden; margin-bottom:16px; background:var(--off-white);}
+.pkg-teaser-img img{width:100%; height:100%; object-fit:cover; display:block;}
+.pkg-teaser h3{font-weight:700; margin:6px 0 10px;}
+@media (max-width: 860px){ .pkg-teaser-grid{grid-template-columns:1fr;} }
+
+/* ---------- Contact for price badge (shared) ---------- */
+.price-tag{
+  display:inline-block;
   font-family:var(--font-mono);
   font-weight:700;
-  font-size:1.8rem;
-  color:var(--navy);
-  margin:14px 0 6px;
+  font-size:.68rem;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  color:var(--red);
+  border:1px solid var(--red);
+  border-radius:20px;
+  padding:6px 14px;
+  background:rgba(196,30,58,.06);
+  white-space:nowrap;
 }
-.pkg-teaser .price sup{font-size:.9rem; margin-right:2px;}
-.pkg-teaser h3{font-weight:700;}
-@media (max-width: 860px){ .pkg-teaser-grid{grid-template-columns:1fr;} }
 
 /* ---------- Location preview (home) ---------- */
 .location-band{
@@ -655,14 +665,15 @@ section:not(.bg-ink) .why-item:hover{border-color:var(--red); background:var(--w
 }
 .pkg-card:hover{border-color:var(--red); transform:translateY(-6px); box-shadow:0 20px 36px -18px rgba(0,0,0,.28);}
 .pkg-card:hover::after{opacity:1;}
+.pkg-img{width:100%; height:120px; border-radius:4px; overflow:hidden; margin-bottom:16px; background:var(--off-white);}
+.pkg-img img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .5s var(--ease);}
+.pkg-card:hover .pkg-img img{transform:scale(1.06);}
 .pkg-card h3{font-size:1.08rem; margin-bottom:6px; font-weight:700;}
 .pkg-card .desc{font-size:.88rem; color:var(--gray); margin-bottom:18px; flex-grow:1;}
 .pkg-card .price-row{
-  display:flex; align-items:baseline; justify-content:space-between;
-  border-top:1px solid var(--line); padding-top:16px; margin-bottom:18px;
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  border-top:1px solid var(--line); padding-top:16px; margin-bottom:18px; flex-wrap:wrap;
 }
-.pkg-card .price{font-family:var(--font-mono); font-weight:700; font-size:1.5rem; color:var(--navy);}
-.pkg-card .price sup{font-size:.75rem; margin-right:2px; color:var(--gray);}
 .pkg-card .price-sub{font-family:var(--font-mono); font-size:.68rem; color:var(--gray); text-transform:uppercase; letter-spacing:.04em;}
 .pkg-card .btn{width:100%; justify-content:center; font-size:.72rem;}
 
@@ -672,6 +683,29 @@ section:not(.bg-ink) .why-item:hover{border-color:var(--red); background:var(--w
   color:var(--gray);
   margin-top:30px;
 }
+
+/* ---------- Passport background colour note ---------- */
+.passport-note{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+  font-family:var(--font-mono);
+  font-size:.74rem;
+  color:var(--gray);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  margin:-10px 0 28px;
+  padding:14px 18px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:var(--off-white);
+}
+.swatch-dots{display:flex; gap:6px; flex-shrink:0;}
+.swatch-dots span{width:14px; height:14px; border-radius:50%; display:inline-block; border:1px solid rgba(0,0,0,.15);}
+.swatch-dots .sw-red{background:#C41E3A;}
+.swatch-dots .sw-green{background:#8FD19E;}
+.swatch-dots .sw-blue{background:#3B6FD1;}
 
 /* ---------- Gallery ---------- */
 .gallery-toolbar{

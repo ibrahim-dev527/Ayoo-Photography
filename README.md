@@ -21,7 +21,8 @@ Static HTML/CSS/vanilla JS website for Ayoo Complex Photo Studio (Alajo, Accra),
 │   ├── logo.jpg          Ayoo logo (from supplied asset)
 │   ├── owner.jpg          Studio owner portrait
 │   ├── sample-*.jpg       Sample client photos used across the site
-│   └── Ayoo1.jpg … Ayoo40.jpg   ← gallery images (see below)
+│   ├── Ayoo1.jpg … Ayoo40.jpg   ← gallery images (see below)
+│   └── passport1.jpg, photoshoot1.jpg, etc.   ← package thumbnails (see below)
 └── README.md
 ```
 
@@ -43,13 +44,38 @@ To finish the gallery:
 4. Re-check `gallery.html` afterwards to confirm the count in the
    toolbar ("40 photos") still matches what you actually uploaded.
 
+## ⚠️ Add the package thumbnails
+
+Every package card on `services.html` (and the three teaser cards on
+`index.html`) references a small thumbnail image that doesn't exist
+yet. Add your own photos to `/images/` using this exact naming:
+
+| Category | Files |
+|---|---|
+| Passport Photos | `passport1.jpg`, `passport2.jpg`, `passport3.jpg` |
+| Photoshoot | `photoshoot1.jpg`, `photoshoot2.jpg` |
+| Traditional Shoot | `traditional1.jpg` |
+| Couple Shoot | `couple1.jpg` |
+| Family Shoot | `family1.jpg` … `family5.jpg` |
+| Graduation Shoot | `graduation1.jpg` |
+| Frames | `frame1.jpg` … `frame8.jpg` |
+| Birthday Party Shoot | `birthday1.jpg`, `birthday2.jpg` |
+| Outdooring / Naming Shoot | `outdooring1.jpg`, `outdooring2.jpg` |
+| Engagement / Traditional Packages | `engagement1.jpg`, `engagement2.jpg` |
+| White Wedding Packages | `wedding1.jpg`, `wedding2.jpg` |
+| Funeral Packages | `funeral1.jpg` |
+
+Numbers follow the order each package appears in on the page (e.g.
+`family1.jpg` = 2 People, `family2.jpg` = 3 People, and so on). Any
+missing file is hidden automatically by the `onerror` handler on each
+`<img>`, so the layout won't break in the meantime.
+
 ## Contact details used
 
 - Phone / WhatsApp: **024 406 0681** (from the supplied flyer)
-- Location: Alajo, Accra, Ghana (no exact street address or GPS pin was
-  supplied, so the map and "Get Directions" button currently point to a
-  general "Alajo, Accra" search — swap in the exact address/coordinates
-  once you have them, in `contact.html` and `index.html`)
+- Location: Alajo Rd, Alajo, Accra, Ghana — the map embeds and
+  "Get Directions" button on `index.html`, `contact.html` and the
+  footer all point to the verified Google Maps listing
 - Social media: no Instagram/Facebook/TikTok/YouTube accounts could be
   verified as belonging to Ayoo, so those icons are shown as disabled
   placeholders in the footer and contact page. Update the `href`s once
@@ -57,11 +83,14 @@ To finish the gallery:
 
 ## Pricing
 
-All prices in `services.html` are taken directly from the supplied
-"AYOO PACKAGELIST" flyer, plus the separate Graduation Shoot flyer
-(GH₵200 for 3 pictures, book 3 days ahead). If prices change, edit the
-`.pkg-card` blocks in `services.html` — each package's price and copy
-lives in one card, no shared table to break.
+Prices are not shown anywhere on the site. Every package card displays
+a "Contact for Price" badge, and every "Book This Package" button opens
+a WhatsApp chat to Ayoo with the exact package pre-filled in the
+message, so pricing is shared directly by the studio. The chatbot
+follows the same rule — it describes packages but hands off to
+WhatsApp for pricing. If you'd like prices shown on the site again,
+each `.pkg-card` in `services.html` has a `.price-row` where a price
+element can be re-added.
 
 ## Deploying
 

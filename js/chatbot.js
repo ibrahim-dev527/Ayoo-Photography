@@ -20,51 +20,63 @@
     },
     {
       keywords: ['passport'],
-      reply: () => "Passport photos: Normal (45x35) is GH₵30, softcopy or hardcopy. American size (50x50) is GH₵60 hardcopy or GH₵40 softcopy. A 3-picture normal shoot (5x7) is GH₵100. See the full list on the Services page."
+      reply: () => "Passport photos come in three packages: Normal (45x35), American size (50x50), and a 3 picture normal shoot (5x7), all softcopy or hardcopy. Backgrounds are available in red, light green or blue, meeting government, university and international standards. See the full list on the Services page, or tap below to get pricing from Ayoo directly.",
+      forceHandoff: true
     },
     {
       keywords: ['photoshoot','outfit','studio shoot'],
-      reply: () => "Studio photoshoots: 5 pictures in one outfit is GH₵150, and 10 pictures in two outfits is GH₵300 — both hardcopy or softcopy, in studio."
+      reply: () => "Studio photoshoots come as 5 pictures in one outfit, or 10 pictures in two outfits, both hardcopy or softcopy, in studio. See the Services page for details, or message Ayoo for pricing.",
+      forceHandoff: true
     },
     {
       keywords: ['family'],
-      reply: () => "Family shoots scale with group size: 2 people (3 pics) GH₵200, 3 people (3 pics) GH₵300, 4 people (4 pics) GH₵400, 5 people (5 pics) GH₵500, 6 people (6 pics) GH₵600."
+      reply: () => "Family shoots scale with group size, from 2 people up to 6 people, with pictures included matching the group size. See the Services page for details, or message Ayoo for pricing.",
+      forceHandoff: true
     },
     {
       keywords: ['couple'],
-      reply: () => "A couple shoot — 3 pictures in one outfit, hardcopy or softcopy — is GH₵200."
+      reply: () => "A couple shoot includes 3 pictures in one outfit, hardcopy or softcopy. Message Ayoo for pricing and availability.",
+      forceHandoff: true
     },
     {
       keywords: ['traditional'],
-      reply: () => "A traditional wear shoot (3 pictures, hardcopy or softcopy) is GH₵200."
+      reply: () => "A traditional wear shoot includes 3 pictures, hardcopy or softcopy. Message Ayoo for pricing and availability.",
+      forceHandoff: true
     },
     {
       keywords: ['graduation','convocation'],
-      reply: () => "Graduation shoots are GH₵200 for 3 pictures (digital or printed 5x7). Please book at least 3 days before your shoot."
+      reply: () => "Graduation shoots include 3 pictures, digital or printed 5x7. Please book at least 3 days before your shoot, and message Ayoo for pricing.",
+      forceHandoff: true
     },
     {
       keywords: ['frame','framing'],
-      reply: () => "Frames range from GH₵250 (6x8) up to GH₵1,000 (24x36). Full sizes and prices are on the Services page under Frames."
+      reply: () => "Frames come in 8 sizes, from 6x8 up to 24x36. Full sizes are on the Services page under Frames, or message Ayoo for pricing.",
+      forceHandoff: true
     },
     {
       keywords: ['birthday','party'],
-      reply: () => "Birthday party shoots: 25 copies is GH₵800 (GH₵1,600 with video), 50 copies is GH₵1,500 (GH₵3,000 with video)."
+      reply: () => "Birthday party shoots come as 25 copies or 50 copies, hardcopy or softcopy, with video coverage also available. Message Ayoo for pricing.",
+      forceHandoff: true
     },
     {
       keywords: ['outdooring','naming'],
-      reply: () => "Outdooring / naming shoots: 25 copies is GH₵800 (GH₵1,600 with video), 50 copies is GH₵1,500 (GH₵3,000 with video)."
+      reply: () => "Outdooring and naming shoots come as 25 copies or 50 copies, with video coverage also available. Message Ayoo for pricing.",
+      forceHandoff: true
     },
     {
       keywords: ['engagement'],
-      reply: () => "Engagement / traditional packages: 50 copies is GH₵1,500, or GH₵3,500 with video and a photobook."
+      reply: () => "Engagement and traditional packages come as 50 copies, or with full video and a photobook. Message Ayoo for pricing.",
+      forceHandoff: true
     },
     {
       keywords: ['wedding','white wedding'],
-      reply: () => "White wedding packages: 180 copies with coverage-only video is GH₵6,500, and 300 copies with trailer + full coverage video is GH₵8,000."
+      reply: () => "White wedding packages come as 180 copies or 300 copies, both with pendrive or photobook and full video coverage. Message Ayoo for pricing.",
+      forceHandoff: true
     },
     {
       keywords: ['funeral'],
-      reply: () => "Funeral packages (one day): 300 copies with trailer and full coverage video, pendrive or photobook, is GH₵8,000."
+      reply: () => "Funeral packages cover a full day with trailer and full coverage video, pendrive or photobook, at 300 copies. Message Ayoo for pricing.",
+      forceHandoff: true
     },
     {
       keywords: ['location','address','where','alajo','direction','directions','map'],
@@ -81,7 +93,8 @@
     },
     {
       keywords: ['price','cost','how much','pricing'],
-      reply: () => "Prices depend on the service — passport photos start at GH₵30, studio shoots from GH₵150, and full wedding coverage from GH₵6,500. Check the Services page for the complete list, or tell me which shoot you're after."
+      reply: () => "Pricing is shared directly by Ayoo so it stays accurate for your exact request. Tap below to message the studio on WhatsApp, or tell me which shoot you're after and I can point you to the right package.",
+      forceHandoff: true
     },
     {
       keywords: ['phone','call','number','contact'],
